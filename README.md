@@ -1,10 +1,10 @@
 # UAVDT
 
-Projects performed in unmanned aerial vehicle detection and tracking (UAVDT) in Appli and Embodied AI Lab. 
+Projects performed in unmanned aerial vehicles detection and tracking (UAVDT) in Appli and Embodied AI Lab. 
 
 ## Modeling 
 
-Develop a mathematical models of movies acquired by multi-cameras for unmanned aerial vehicles. 
+Develop a mathematical models of videos acquired by multi-cameras for unmanned aerial vehicles. 
 
 ## Benchmarking 
 
